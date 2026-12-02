@@ -3,7 +3,7 @@ title: "F.C.F.D"
 github: "https://github.com/xixilillith/F.C.F.D"
 description: "A fully custom, 3D printed drone."
 created_at: "2026-11-17"
-total_time: "9h"
+total_time: "12h 30m"
 ---
 
 # November 17, 2026: First Frame Design - WIP
@@ -31,3 +31,14 @@ The arms are simple, spaced with the endpoints at 200mm from the center of the f
 It was only after designing these I realized the motors screw in from the bottom. Next journal I will fix that for proper mounting, before finally getting to the PCB.
 
 **Total time spent: 9h**
+
+# December 1, 2026: Finished CAD
+<!-- fabricate:entry 4332 -->
+
+Firstly... *I'm sorry* for the late journal. It has been two weeks since my last and I acknowledge that. Unfortunately, I've been blessed (cursed?) with going to TJHSST, so I didn't have quite the time to journal. I still made progress however, so the next few journals will be me recapping the last two weeks.
+
+In this one, I finished up the (initial) CAD designs. This includes fixing some widths on the arms, redoing the arm mounting system, and fixing some heat set insert dimensions.
+![](https://fabricate.hackclub-assets.com/27d6ff474b10f943b320efe3d7c70021402665f122a8688ac2916c36faf779b1/image-png/image.png)
+In the above image you can see that I've thinned out the section for the motors on the arms so the screws can go in. I also redid the motor mounting system, rotating the dovetail mount so it slides in from the side, allowing vertical thrust without worry of movement. Then the cover plate, which is now mounted with two more M3 screws rather than custom pins. Just easier that way, and also actually printable now. So, I printed it. That's for the next journal.
+
+**Total time spent: 3h 30m**
